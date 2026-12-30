@@ -65,7 +65,7 @@ Notice the white RFID clip passing the reader and the spool in the center tablet
 
 ### 🎬 Video – Automatischer Filamentwechsel
 
-[▶ Video ansehen](docs/video.html)
+[▶ Video ansehen](https://andidruckt.github.io/kobra-rfid-spool/video.html)
 
 ## Features
 
