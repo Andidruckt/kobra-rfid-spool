@@ -63,10 +63,9 @@ A video showing the filament switching from white to black.
 
 Notice the white RFID clip passing the reader and the spool in the center tablet changing from white to black.
 
-<video width="100%" controls>
-  <source src="../images/Video1.mp4" type="video/mp4">
-  Your browser does not support this video.
-</video>
+### 🎬 Video – Automatischer Filamentwechsel
+
+[▶ Video ansehen](docs/video.html)
 
 ## Features
 
