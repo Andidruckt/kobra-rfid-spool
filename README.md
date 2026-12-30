@@ -69,10 +69,9 @@ Ein Video wo das Filament von weiß auf schwarz wechselt
 Man beachte den weißen RFID Clip wie er  beim Leser vorbei kommt und in mittleren Tablet die Spule von weiß auf schwarz ändert.
 
 
-<video width="100%" controls>
-  <source src="docs/images/Video1.mp4" type="video/mp4">
-  Dein Browser unterstützt dieses Video nicht.
-</video>
+### 🎬 Video – Automatischer Filamentwechsel
+
+[▶ Video ansehen](docs/video.html)
 
 
 ## Funktionen
